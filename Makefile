@@ -62,7 +62,7 @@ msan:
 	go test -msan -short $$(go list ./... | grep -v /vendor/)
 
 smoke-observability:
-	go run -mod=vendor ./contrib
+	go run -mod=vendor ./contrib --geoip-path testdata/IPinfo-Lite-Test.mmdb --address 81.2.69.142 --timeout 5m
 
 # Regenerate the synthetic MMDB test fixtures from the standalone generator module.
 fixtures:

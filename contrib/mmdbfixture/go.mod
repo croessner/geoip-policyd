@@ -1,6 +1,6 @@
 module geoip-policyd/contrib/mmdbfixture
 
-go 1.27.1
+go 1.27.5
 
 require github.com/maxmind/mmdbwriter v1.2.0
 
