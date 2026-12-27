@@ -342,6 +342,8 @@ func (p *serviceProcess) args(redisPort int, otlpEndpoint string) []string {
 		"--http-port", strconv.Itoa(p.httpPort),
 		"--redis-address", loopbackAddress,
 		"--redis-port", strconv.Itoa(redisPort),
+		"--redis-replica-address", loopbackAddress,
+		"--redis-replica-port", strconv.Itoa(redisPort),
 		"--redis-database-number", "1",
 		"--redis-prefix", "otel_smoke_",
 		"--geoip-path", p.config.geoIP,
